@@ -12,7 +12,10 @@ html, body {
 }
 
 
-
+img {
+  height: auto;
+  max-width: 100%;
+}
 
 /* mostly text styling  */
 .title {
