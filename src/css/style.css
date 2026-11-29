@@ -7,6 +7,7 @@ html, body {
     color :#748485;
     overflow-y: scroll;
     cursor: url(../img/cursor.cur), auto;
+    line-height: 1;
 }
 
 
