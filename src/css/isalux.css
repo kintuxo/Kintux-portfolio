@@ -29,6 +29,13 @@ img {
     font-family: 'DejaVu Sans Mono';
     font-size: medium;
 }
+
+.textless {
+    color :#748485;
+    font-family: 'DejaVu Sans Mono';
+    font-size: small;
+}
+
 .caption {
     color :#748485;
     font-family: 'DejaVu Sans Mono';
